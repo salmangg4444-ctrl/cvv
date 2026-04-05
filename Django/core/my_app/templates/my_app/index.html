@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+{% for p in photos %}
+  <div>
+    <h1>{{ p.title }}</h1>
+    <img src="{{ p.photo.url }}" alt="{{ p.title }}">
+  </div>
+{% endfor %}
+</body>
+</html>
